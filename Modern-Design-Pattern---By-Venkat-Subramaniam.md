@@ -1,3 +1,5 @@
+Source : https://github.com/ScriptKiddie47/Java/tree/main/Design%20Patterns%20Revisited%20in%20Modern%20Java%20by%20Venkat%20Subramaniam
+
 ## Optional: patterns and anti-patterns
 Null is a smell
 #### Effective Java: Do not return a null, instead return an empty *collection*.
